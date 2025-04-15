@@ -1,0 +1,313 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.cart-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    padding: 25px;
+}
+
+.cart-header {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    color: #444;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 16px;
+    background: #f3f4f6;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.book-image {
+    width: 90px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.book-details {
+    flex-grow: 1;
+}
+
+.book-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+    color: #333;
+}
+
+.book-author {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+    font-style: italic;
+}
+
+.book-id {
+    font-size: 14px;
+    color: #999;
+}
+.price {
+    font-size: 14px;
+    color: #d10505;
+}
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.quantity-controls button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: #4caf50;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.quantity-controls button:hover {
+    background: #45a049;
+}
+
+.quantity {
+    width: 50px;
+    text-align: center;
+    font-size: 16px;
+    border: none;
+    background: #f3f4f6;
+    color: #333;
+}
+
+.remove-button {
+    background: none;
+    border: none;
+    color: #f44336;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.remove-button:hover {
+    transform: scale(1.2);
+    color: #e53935;
+}
+
+.borrow-request-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 50px; /* Shape changed to pill */
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.borrow-request-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+    background-color: #218838;
+}
+
+.login-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.login-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.4);
+    background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-controls {
+        margin-top: 10px;
+    }
+}
+.cart-empty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px; /* Chiều cao phù hợp */
+    background: linear-gradient(135deg, #f0f4f8, #e9ecef);
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.animated-text {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #495057;
+    text-align: center;
+    background: linear-gradient(90deg, #ff6f61, #ff856b, #ffaba4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glowing-effect 3s infinite alternate ease-in-out;
+}
+
+/* Hiệu ứng động hiện đại */
+@keyframes glowing-effect {
+    0% {
+        text-shadow: 0 0 5px rgba(255, 111, 97, 0.5), 0 0 10px rgba(255, 133, 107, 0.4), 0 0 15px rgba(255, 171, 164, 0.3);
+    }
+    100% {
+        text-shadow: 0 0 10px rgba(255, 111, 97, 0.7), 0 0 20px rgba(255, 133, 107, 0.6), 0 0 30px rgba(255, 171, 164, 0.5);
+    }
+}
+
+.order-summary {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.order-summary h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.order-summary .form-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.order-summary input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.order-summary .apply-coupon {
+    padding: 10px 16px;
+    background-color: #17a2b8;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.order-summary .apply-coupon-delete {
+    padding: 10px 16px;
+    background-color: #c20d16;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.order-summary .apply-coupon:hover {
+    background-color: #138496;
+}
+
+.order-summary ul {
+    list-style: none;
+    padding: 0;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.order-summary li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.order-summary li.total {
+    font-weight: 700;
+    font-size: 18px;
+    color: #000;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.checkout-button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #00c853, #2e7d32);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 200, 83, 0.3);
+    transition: all 0.35s ease;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.checkout-button:hover {
+    background: linear-gradient(135deg, #2e7d32, #00c853);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(0, 200, 83, 0.4);
+}
+
+.checkout-button:active {
+    transform: scale(0.98);
+    box-shadow: 0 4px 12px rgba(0, 200, 83, 0.2);
+}
+

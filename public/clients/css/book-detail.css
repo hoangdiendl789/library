@@ -1,0 +1,325 @@
+/* .container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+} */
+
+.product-card {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-section {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+h1 {
+    font-size: 24px !important;
+    color: #333;
+}
+
+.author {
+    font-size: 14px;
+    color: #555;
+}
+
+.flash-sale {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: red;
+    font-weight: bold;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.discounted-price {
+    font-size: 22px;
+    color: #f00;
+    font-weight: bold;
+}
+
+.original-price {
+    font-size: 16px;
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.add-to-cart {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.add-to-favorite {
+    background-color: #f50057;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-favorite:hover {
+    background-color: #d4004c;
+}
+
+
+.buy-now {
+    background-color: #ff5722;
+    color: #fff;
+}
+
+.related-items div {
+    background-color: #f8f8f8;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.details div {
+    font-size: 14px;
+    color: #333;
+}
+
+.related-items {
+    display: flex;
+    gap: 10px;
+}
+.reviews-section {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.reviews-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.rating-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rating-overview {
+    text-align: center;
+}
+
+.rating-score {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+}
+
+.rating-stars {
+    font-size: 20px;
+    color: #ddd; /* Màu xám cho sao trống */
+}
+
+.rating-details {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.rating-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.rating-bar span {
+    width: 50px;
+    font-size: 14px;
+    color: #555;
+}
+.star-rating {
+    direction: rtl;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    color: #ddd;
+    font-size: 24px;
+    padding: 0 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.star-rating-checked {
+    color: #ffc107 !important;
+}
+
+.bar-container {
+    flex: 1;
+    height: 8px;
+    background-color: #eee;
+    border-radius: 4px;
+    margin: 0 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.bar {
+    height: 100%;
+    background-color: #ffc107;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.review-note {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.review-note a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.review-note a:hover {
+    text-decoration: underline;
+}
+
+.comment-form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.comment-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.comment-form .submit-comment {
+    align-self: flex-end;
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.comment-form .submit-comment:hover {
+    background-color: #0056b3;
+}
+
+.comment-list {
+    margin-top: 15px;
+}
+
+.comment {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.comment .username {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.comment .comment-date {
+    font-size: 12px;
+    color: #888;
+}
+
+.comment p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #555;
+}
+.comment-form .submit-comment {
+    align-self: flex-end;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #ff6b6b, #f94d6a);
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.comment-form .submit-comment:hover {
+    background: linear-gradient(45deg, #f94d6a, #ff6b6b);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.comment-form .submit-comment:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+.create-cmt {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+}
+#number {
+    width: 40px; /* Chiều ngang ngắn hơn */
+    height: 30px; /* Chiều cao cố định */
+    padding: 5px; /* Gọn hơn */
+    font-size: 14px; /* Kích thước chữ nhỏ */
+    border: 1px solid #ccc; /* Viền nhẹ */
+    border-radius: 5px; /* Bo góc */
+    text-align: center; /* Canh giữa văn bản */
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1); /* Hiệu ứng bóng bên trong */
+}
+
+#number:focus {
+    border-color: #007bff; /* Đổi màu viền khi focus */
+    outline: none; /* Bỏ đường viền mặc định */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Thêm ánh sáng xanh nhạt */
+}
+

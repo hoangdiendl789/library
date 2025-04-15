@@ -1,0 +1,49 @@
+.form-container {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    margin: auto;
+    max-width: 600px;
+}
+
+/* Tiêu đề */
+.form-title {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #4a90e2;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Input */
+.form-control {
+    border-radius: 25px;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 6px rgba(74, 144, 226, 0.5);
+}
+
+/* Nút submit */
+.btn-submit {
+    background: linear-gradient(to right, #4a90e2, #007bff);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(74, 144, 226, 0.3);
+}
+
+.btn-submit:hover {
+    background: linear-gradient(to right, #007bff, #4a90e2);
+    transform: scale(1.05);
+}

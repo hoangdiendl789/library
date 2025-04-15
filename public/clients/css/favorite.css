@@ -1,0 +1,100 @@
+/* Tổng thể */
+body {
+    background-color: #f3f4f6;
+    font-family: 'Roboto', sans-serif;
+    color: #374151;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container chứa các thẻ sách */
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép xuống dòng khi không đủ không gian */
+    gap: 20px; /* Giảm khoảng cách giữa các thẻ */
+    justify-content: center; /* Canh giữa các thẻ */
+    padding: 20px; /* Khoảng cách bên trong container */
+}
+
+/* Thẻ sách */
+.book-card {
+    width: 240px; /* Độ rộng nhỏ hơn */
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column; /* Bố cục dọc */
+    padding: 15px; /* Giảm khoảng cách bên trong */
+}
+
+/* Hiệu ứng khi di chuột vào thẻ sách */
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Hình ảnh sách */
+.book-image {
+    width: 100%; /* Độ rộng luôn chiếm toàn bộ container */
+    aspect-ratio: 1 / 1; /* Giữ tỷ lệ hình vuông */
+    object-fit: contain; /* Hiển thị toàn bộ ảnh mà không bị cắt */
+    border-radius: 8px;
+    background-color: #f3f4f6; /* Màu nền nếu ảnh không lấp đầy khung */
+    margin-bottom: 15px; /* Giảm khoảng cách với nội dung */
+}
+
+/* Thông tin sách */
+.book-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px; /* Giảm khoảng cách giữa các dòng */
+}
+
+/* Tiêu đề sách */
+.book-title {
+    font-size: 1rem; /* Kích thước nhỏ hơn */
+    font-weight: bold;
+    color: #1f2937;
+    margin: 0;
+    white-space: nowrap; /* Không xuống dòng */
+    overflow: hidden; /* Ẩn phần nội dung tràn */
+    text-overflow: ellipsis; /* Thêm dấu "..." nếu nội dung dài */
+}
+
+/* Tác giả */
+.book-author {
+    font-size: 0.875rem; /* Kích thước nhỏ hơn */
+    color: #6b7280;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Nút xóa */
+.delete-button {
+    position: absolute;
+    top: 10px; /* Cân chỉnh vị trí */
+    right: 10px; /* Cân chỉnh vị trí */
+    background-color: #f87171;
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    width: 28px; /* Kích thước nhỏ hơn */
+    height: 28px; /* Kích thước nhỏ hơn */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hiệu ứng khi di chuột vào nút xóa */
+.delete-button:hover {
+    background-color: #dc2626;
+    transform: scale(1.1);
+}
