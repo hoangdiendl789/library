@@ -24,7 +24,7 @@ class CreateBorrowReturnsTable extends Migration
             $table->string('status')->default('chưa trả');
             $table->timestamps();
             $table->softDeletes();
-            $table->foreign('id_user')->references('id')->on('users')->onDelete('cascade')->onUpdate('cascade');
+            $table->foreign('user_id')->references('id')->on('users')->onDelete('cascade')->onUpdate('cascade');
             $table->foreign('approver_user_id')->references('id')->on('users')->onUpdate('cascade');
         });
     }

@@ -36,6 +36,7 @@ Shop
       <!-- Book Cards -->
       <div class="col-md-9">
         <div class="row g-4">
+          @if($book->count())
           @foreach($book as $key => $value)
           <div class="col-md-4 click-view" data-id={{ $value->id }}>
             <div class="book-card">
@@ -59,6 +60,11 @@ Shop
             </div>
           </div>
           @endforeach
+          @else
+          <h1 style="color: #ff5733; font-size: 24px; font-weight: bold; text-align: center; padding: 20px; border: 2px solid #ff5733; border-radius: 10px; background-color: #f8d7da; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin-top: 50px; width: 70%; margin-left: auto; margin-right: auto;">
+              Không có sản phẩm cho phân loại này !!!
+          </h1>
+          @endif
         </div>
       </div>
     </div>
